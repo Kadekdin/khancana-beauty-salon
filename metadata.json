@@ -1,0 +1,6 @@
+{
+  "name": "Khancana Beauty Salon",
+  "description": "Temukan pengalaman perawatan kecantikan yang istimewa bersama Khancana Beauty Salon. Nikmati berbagai pilihan perawatan rambut, wajah, dan makeup dengan pelayanan profesional serta sentuhan penuh perhatian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
