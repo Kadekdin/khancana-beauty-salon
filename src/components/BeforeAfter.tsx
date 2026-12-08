@@ -8,8 +8,8 @@ export default function BeforeAfter() {
   const comparisonData = {
     hair: {
       title: "Sentuhan Hairdo",
-      before: "src/pict/samping.jpg",
-      after: "src/pict/belakang.jpg",
+      before: "/public/pict/samping.jpg",
+      after: "/public/pict/belakang.jpg",
       beforeAlt: "Dilakukan dengan detail dan menyesuaikan dengan semanggi",
       afterAlt:
         "Tampak belakang yang rapi, elegan, dan sesuai dengan keinginan pelanggan.",
