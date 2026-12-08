@@ -3,13 +3,13 @@ import { motion } from "motion/react";
 import { Sparkles, ArrowRightLeft, CheckCircle2 } from "lucide-react";
 
 export default function BeforeAfter() {
-  const [activeTab, setActiveTab] = useState<"hair" | "skin">("hair");
+  const [activeTab, setActiveTab] = useState<"hair">("hair");
 
   const comparisonData = {
     hair: {
       title: "Sentuhan Hairdo",
-      before: "src\\pict\\samping.jpg",
-      after: "src\\pict\\belakang.jpg",
+      before: "src/pict/samping.jpg",
+      after: "src/pict/belakang.jpg",
       beforeAlt: "Dilakukan dengan detail dan menyesuaikan dengan semanggi",
       afterAlt:
         "Tampak belakang yang rapi, elegan, dan sesuai dengan keinginan pelanggan.",
@@ -19,24 +19,6 @@ export default function BeforeAfter() {
         "Dilakukan dengan detail",
         "Hasil rapi dan elegan",
         "Sesuai dengan keinginan pelanggan",
-      ],
-    },
-    skin: {
-      title: "Premium Skin Resurfacing",
-      before:
-        "https://lh3.googleusercontent.com/aida-public/AB6AXuAm-Uyf3tHdG35c15FYGNVoaXEQAzELl7vPSs1HP3wSTKFV1haPM8xU-KY8D26Oko8LZLze7gwkMmM8Mpj5kBIT83TOEETqzpfvrHQJj_m0Qt292JvPFsMHS23MbjF4cHspDKAKExAxz7ysT20DNQLBobI1URQrObFKaAJstXzhChcpfrEkhCaVry4ZP92SqCr70epDUvpIcrlKNM9FneTbllrBj44IJnjC9V3n-nsUjFjV7BLdfD0y",
-      after:
-        "https://lh3.googleusercontent.com/aida-public/AB6AXuC9paahju2OWTZVyJU9qBnrml9tud4Jz1HinaS47fU_bIyxZje3vy0ccdaJuyimJcU0OQN0CMbdizf1sKhEVLnGS3tx4RVvOs-dVPlCaYoeTsjd1x5Aw2usp9UVQtwK200cLykun0lI2nyhKmomMoTnxLlpZbmW4jF-dAE9208h6DXAFrS1CnyOymA7lWFNYHrLq0oxiOurDTiUn-tIz6qi0Byj7zqzvEVUjIJnQmhQAknf5WAm1gZp",
-      beforeAlt:
-        "Dull, uneven pigmentation and rough skin texture before the Hydra facial.",
-      afterAlt:
-        "Extremely radiant, deep cleansed, clear-glass skin tone after professional treatment.",
-      duration: "Hydra-Peel + LED Therapy",
-      benefits: [
-        "Shrinks clogged pores",
-        "Exfoliates dead skin cells",
-        "Intense dermal plumping",
-        "Soothes acne inflammation",
       ],
     },
   };
