@@ -27,7 +27,6 @@ import { Service, Booking } from "./types";
 import HeroSlider from "./components/HeroSlider";
 import ServicesMenu from "./components/ServicesMenu";
 import BeforeAfter from "./components/BeforeAfter";
-import ReviewsSection from "./components/ReviewsSection";
 import BookingForm from "./components/BookingForm";
 import InteractiveMap from "./components/InteractiveMap";
 import GalleryExcellence from "./components/GalleryExcellence";
@@ -403,9 +402,6 @@ export default function App() {
         {/* Interactive Bento Gallery with Lightbox zoom */}
         <GalleryExcellence />
 
-        {/* Verified Google Reviews & Customer reviews forms */}
-        <ReviewsSection />
-
         {/* Fully Interactive Booking Form with slot estimator */}
         <BookingForm
           selectedService={selectedService}
@@ -531,7 +527,7 @@ export default function App() {
       <div className="fixed bottom-6 right-6 flex flex-col gap-3.5 z-40">
         {/* WhatsApp Button */}
         <a
-          href={`https://wa.me/919016852181?text=Hello!%20I'd%20like%20to%20inquire%20about%20booking%20a%20hair/skin%20session%20at%20Premium%20Beauty%20Salon.`}
+          href="https://wa.me/6281338605537?text=Haii%2C%20saya%20ingin%20bertanya%20seputar%20treatment%20di%20Khancana%20Beauty%20Salon"
           target="_blank"
           rel="noopener noreferrer"
           className="w-12 h-12 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-transform duration-300 cursor-pointer"

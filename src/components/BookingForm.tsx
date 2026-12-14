@@ -362,7 +362,7 @@ Terima kasih!
                       <span className="w-6 h-6 flex items-center justify-center rounded-full border border-primary">
                         +
                       </span>
-                      Tambah Layanan
+                      Tambah Layanan (Jika ingin menambahkan layanan lain)
                     </button>
                   </div>
 
@@ -460,7 +460,6 @@ Terima kasih!
                         {activeService.map((service) => (
                           <div key={service.id} className="space-y-3">
                             <div className="rounded-lg overflow-hidden h-32 w-full relative">
-
                               <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
 
                               <span className="absolute bottom-3 left-3 text-white font-headline text-sm">
