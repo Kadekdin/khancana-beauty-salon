@@ -1,12 +1,12 @@
-# 💄 Premium Beauty Salon
+# Khancana Beauty Salon
 
-A modern and responsive beauty salon website designed to provide an elegant online presence for salons. Built with a clean UI, smooth user experience, and mobile-first responsive design.
+A modern and responsive website developed for Khancana Beauty Salon, showcasing its beauty treatments and professional salon services. Designed with an elegant gold-and-black visual identity, intuitive user experience, and mobile-friendly interface. The website aims to strengthen the salon's online presence, promote its services, and make appointment bookings easier through WhatsApp.
 
 ---
 
 ## 🌐 Live Demo
 
-https://premium-beauty-salon-230755971774.asia-southeast1.run.app
+https://khancana-beauty-salon.vercel.app/
 
 ---
 
@@ -15,12 +15,13 @@ https://premium-beauty-salon-230755971774.asia-southeast1.run.app
 - Modern and elegant UI
 - Fully Responsive Design
 - Beauty Services Section
-- Customer Testimonials
 - Pricing Plans
 - Appointment Call-to-Action
 - Contact Information
 - Smooth Scrolling
 - Optimized Performance
+- WhatsApp Integration
+- Booking Confirmation
 
 ---
 
@@ -31,28 +32,6 @@ https://premium-beauty-salon-230755971774.asia-southeast1.run.app
 - Tailwind CSS
 - Vite
 - Google AI Studio
-
----
-
-## 🚀 Getting Started
-
-Clone the repository
-
-```bash
-git clone https://github.com/YOUR_USERNAME/premium-beauty-salon.git
-```
-
-Install dependencies
-
-```bash
-npm install
-```
-
-Start the development server
-
-```bash
-npm run dev
-```
 
 ---
 
@@ -68,29 +47,6 @@ styles/
 
 ---
 
-## 📸 Screenshots
-
-<img width="1920" height="1080" alt="Screenshot (418)" src="https://github.com/user-attachments/assets/7d918a58-b967-44d7-a610-b0407608ca81" />
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
----
-
 ## 📄 License
 
-This project is for educational and portfolio purposes.
+This project is developed to promote the business and portfolio purposes.
